@@ -6,8 +6,8 @@
     <atom:link href="https://www.amapac.io/feed.xml" rel="self" type="application/rss+xml" />
     <description>As Much As Possible As Code</description>
     <language>en-gb</language>
-    <pubDate>Mon, 14 Dec 2026 12:25:18 +0000</pubDate>
-    <lastBuildDate>Mon, 14 Dec 2026 12:25:18 +0000</lastBuildDate>
+    <pubDate>Mon, 21 Dec 2026 12:25:57 +0000</pubDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:25:57 +0000</lastBuildDate>
 
     <item>
       <title>Jenkins Configuration as Code (JCasC)</title>
